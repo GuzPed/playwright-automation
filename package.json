@@ -1,0 +1,28 @@
+{
+  "name": "playwright-automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "tests": "npx playwright test",
+    "tests headed": "npx playwright test --headed",
+    "test: specific test" : "npx playwright test --grep example2.spec.js",
+    "test: specific test headed" : "npx playwright test --grep example2.spec.js --headed",
+    "test: tag" : "npx playwright test --grep @env-test",
+    "test: tag headed" : "npx playwright test --grep @env-test --headed",
+    "report": "npx playwright show-report"
+    
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.64.1",
+    "@types/node": "^26.6.6",
+    "dotenv": "^18.0.9"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.6.0"
+  }
+}
